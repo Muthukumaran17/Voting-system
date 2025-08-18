@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Voting System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 16px; }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 20px; box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
+    h1 { margin: 0 0 12px; }
+    .candidates { display: grid; gap: 10px; margin: 16px 0; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    button { cursor: pointer; padding: 10px 14px; border-radius: 8px; border: 1px solid #ccc; background: #f7f7f7; }
+    button:hover { filter: brightness(0.98); }
+    #message { margin-top: 10px; min-height: 20px; }
+    #results { margin-top: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Voting System</h1>
+    <p>Select your candidate and cast your vote. (Demo app – one vote per device)</p>
+
+    <!-- Candidate options -->
+    <form id="voteForm" class="candidates">
+      <label><input type="radio" name="candidate" value="Alice" /> Alice</label>
+      <label><input type="radio" name="candidate" value="Bob" /> Bob</label>
+      <label><input type="radio" name="candidate" value="Charlie" /> Charlie</label>
+    </form>
+
+    <div class="actions">
+      <button id="voteBtn" type="button">Vote</button>
+      <button id="showBtn" type="button">Show Results</button>
+      <button id="resetBtn" type="button" title="For demo/testing only">Reset (Demo)</button>
+    </div>
+
+    <div id="message"></div>
+    <ul id="results"></ul>
+  </div>
+
+  <!-- The page will fully work after vote.js is added in the backend step -->
+  <script src="vote.js"></script>
+</body>
+</html>
